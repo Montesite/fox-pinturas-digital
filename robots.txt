@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.foxpinturas.com.br/sitemap.xml
+Sitemap: https://foxpinturas.com.br/sitemap.xml
